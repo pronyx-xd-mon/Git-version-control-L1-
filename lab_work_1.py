@@ -1,0 +1,39 @@
+# A very simple and incomplete script that simulates registering on an arbitrary online platform
+
+username = input("Enter your name ")
+
+
+if username.upper() == username:
+    print("This format is not supported, disable CapsLock ")
+
+elif username.lower() == username:
+    print("This format is not supported")
+
+else:
+    print("The username is available")
+
+    password = input("Enter a password ")
+
+    if len(password) < 12:
+        print("Password is too short, try another one")
+
+    else:
+        print("Available")
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
